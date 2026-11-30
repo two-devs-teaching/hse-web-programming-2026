@@ -1,0 +1,24 @@
+{
+    "name": "hw-6-deploy-frontend",
+    "version": "1.0.0",
+    "description": "Homework #6. Тестирование и деплой",
+    "source": "./src/pages/*.html",
+    "scripts": {
+        "start": "parcel ./src/pages/*.html",
+        "build": "parcel build --public-url ./",
+        "deploy": "rm -rf dist && npm run build && gh-pages -d dist",
+        "test": "jest",
+        "test:watch": "jest --watch",
+        "test:coverage": "jest --coverage"
+    },
+    "devDependencies": {
+        "@babel/core": "^7.29.16",
+        "@babel/preset-env": "^7.29.14",
+        "babel-jest": "^30.5.2",
+        "gh-pages": "^6.3.0",
+        "jest": "^30.5.2",
+        "jest-environment-jsdom": "^30.5.2",
+        "jsdom": "^31.0.1",
+        "parcel": "^2.16.4"
+    }
+}
